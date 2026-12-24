@@ -1,0 +1,5 @@
+Item,Part_Name,Material_Spec,Qty,Manufacturing_Process
+1,Flanged Pan Base Pedestal,PETG / ABS 3D Printed,1,FDM 0.2mm Layer
+2,Symmetric Coaxial U-Yoke Arm,PETG / ABS 3D Printed,1,FDM 0.2mm Layer
+3,HC-SR04 & Vision Tilt Cradle,PETG / ABS 3D Printed,1,FDM 0.2mm Layer
+4,MG996R / Standard Servo + M3 Fasteners,Off-The-Shelf Actuator,2,Standard Hardware
